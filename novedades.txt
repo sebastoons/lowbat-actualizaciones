@@ -1,0 +1,2 @@
+l8f0ZthYRQ0nyFUN6xSdwOivzXWca6fZPd8aiVqFqERwkh/Tb9FH3RN/+XuzUsHdiITvKvBdUVw9fSvghPfYaU4tOGWMXRBs1b6ofXR9eVMMRojx/af10USujPqljWNwsM+ygNjTv7N2bpIXv8J+uB2FRqGFzrtHLbemkJSlxiQwKlB9L9UO32tWpFscqb5SxkZZ7adlTskl6hMlRXFiKT1gjt8+Wzfd1npCM75HRyQqpOIblDHH25cUof/aVa0uHkgNz2qdgvSbjEiwsuuHYNQvWRwCX6AfSpwU/wZDA2P8J/DU8EdRtzOzSoOKLOFDJjBnp+q2Fyi7jE5tdJP7l0qgjNBVKqaITGkrd4cm+MzFdk8Jd7ceEbaFpMo5IY6HQRuk6VYkaexz286toulx7f0UIIXp83QCslGVGCijGpIIHAqwzWOu50REjMe763Urc/N+ybzdKffqg+h30tc2dk/25GAdO+vwXi/58KbRquoqZgE2dJm9REK7SrggDqE1
+{"version": 1, "base": 1, "notas": "", "pc": {}, "android": {}}
